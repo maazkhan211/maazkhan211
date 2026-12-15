@@ -239,7 +239,7 @@ Explains and completes code with a local code LLM (DeepSeek-Coder, CodeLlama) �
 
 ### 🏆 Certifications & Achievements
 
-- 🥈 **2nd position, Industrial Open House 2024** — plus a Certificate of Quality Assurance and performance bonus for on-the-job contribution.
+- 🥈 **2nd position, Industrial Open House 2024**
 - 🎓 **Deep Learning Specialization** — DeepLearning.AI (Coursera).
 - 💻 **Certified in Web Development (Front-End).**
 
