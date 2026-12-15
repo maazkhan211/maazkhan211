@@ -229,6 +229,14 @@ Explains and completes code with a local code LLM (DeepSeek-Coder, CodeLlama) �
 
 ---
 
+### 📈 By the numbers
+
+<p align="center"><img src="assets/stats.svg" alt="Measured results and language split" width="100%" /></p>
+
+<p align="center"><sub><i>Figures drawn from production work and the projects above.</i></sub></p>
+
+---
+
 ### 🏆 Certifications & Achievements
 
 - 🥈 **2nd position, Industrial Open House 2024** — plus a Certificate of Quality Assurance and performance bonus for on-the-job contribution.
