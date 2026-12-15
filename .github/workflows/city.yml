@@ -1,0 +1,35 @@
+name: Update 3D contribution city
+
+# Needs a repo secret PROFILE_TOKEN: a classic PAT with the "repo" scope, so private
+# repos are counted. Without it this workflow does nothing (the committed files stay as-is).
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+    steps:
+      - if: env.PROFILE_TOKEN != ''
+        uses: actions/checkout@v4
+      - if: env.PROFILE_TOKEN != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: env.PROFILE_TOKEN != ''
+        run: python scripts/gen_city.py
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+      - if: env.PROFILE_TOKEN != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/city.svg assets/snake-city.svg docs/data.json
+          git diff --cached --quiet || git commit -m "Update 3D contribution city"
+          git push
