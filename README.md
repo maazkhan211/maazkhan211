@@ -16,6 +16,7 @@
 AI/ML & Data Analyst building **production AI systems for road-infrastructure intelligence** — RAG diagnostic assistants, deep-learning distress detection, offline-first field apps and live geospatial dashboards — alongside privacy-first **local LLM tooling** (RAG, agents, AutoML). Strong across data engineering, geospatial analysis and BI: Power BI, ArcGIS, Tableau, PostgreSQL/PostGIS. Currently seeking **full-time AI/ML, data analytics and data engineering roles in Pakistan and remote**.
 
 <a href="https://linkedin.com/in/maaz-rehman-505131233"><img src="https://img.shields.io/badge/LinkedIn-maaz--rehman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/maazkhan211/maazkhan211/raw/main/Maaz_Rehman_CV.pdf"><img src="https://img.shields.io/badge/Download-CV_(PDF)-27D9F2?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
 <a href="mailto:maazrehman368@gmail.com"><img src="https://img.shields.io/badge/Email-maazrehman368-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/maazkhan211"><img src="https://komarev.com/ghpvc/?username=maazkhan211&style=flat-square&color=2F81F7&label=Profile+views" /></a>
 
