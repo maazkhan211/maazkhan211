@@ -4,7 +4,7 @@ name: Update 3D contribution city
 # repos are counted. Without it this workflow does nothing (the committed files stay as-is).
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
 
 jobs:
